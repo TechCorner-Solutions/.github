@@ -2,7 +2,7 @@
  
 <p align="center">
   Software and security products, built and run by a small team in Romania.<br>
-  Working with clients in Romania, Canada and the United States since March 2025.
+  Working with clients in Romania, Canada and the United States since March 2011.
 </p>
 <p align="center">
   <a href="https://techspot.solutions"><img src="https://img.shields.io/badge/TechCorner-techspot.solutions-044AB3?style=flat-square" alt="TechCorner"></a>
