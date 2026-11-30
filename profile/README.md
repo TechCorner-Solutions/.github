@@ -5,7 +5,7 @@
   Working with clients in Romania, Canada and the United States since March 2025.
 </p>
 <p align="center">
-  <a href="https://4tify.io"><img src="https://img.shields.io/badge/4Tify-4tify.io-044AB3?style=flat-square" alt="4Tify"></a>
+  <a href="https://techspot.solutions"><img src="https://img.shields.io/badge/TechCorner-techspot.solutions-044AB3?style=flat-square" alt="TechCorner"></a>
   <a href="https://github.com/cristian-ist"><img src="https://img.shields.io/badge/Maintainer-cristian--ist-151515?style=flat-square&logo=github" alt="Maintainer: cristian-ist"></a>
   <a href="https://www.linkedin.com/in/cristian-istrate-12210729a/"><img src="https://img.shields.io/badge/LinkedIn-Cristian%20Istrate-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
